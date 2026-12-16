@@ -12,5 +12,3 @@ Operations leader and product builder.
 | <img src="assets/nepsis-media-logo.webp" alt="" width="40"> | [Nepsis](https://github.com/dylanfox-work/nepsis) | Orthodox Christian community, Scripture listening, and live debates. |
 | <img src="assets/kahllo.webp" alt="" width="40"> | [Kahllo](https://github.com/dylanfox-work/kahllo) | Online ordering and automated order calls for restaurants. |
 | <img src="assets/alertwork.webp" alt="" width="40"> | [AlertWork](https://github.com/dylanfox-work/alertwork) | Page-change monitoring and alerts for Chrome. |
-
-These are brief product showcases. Application source code stays private.
